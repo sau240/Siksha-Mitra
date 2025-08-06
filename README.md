@@ -91,6 +91,8 @@ Download from: https://github.com/tesseract-ocr/tesseract
 - Database: MongoDB Atlas
 - Hosting/Local Execution: Offline, lightweight server
 
-License
-This project is released under the MIT License. You are free to use, modify, and distribute with attribution.
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+
 
